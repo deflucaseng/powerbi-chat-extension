@@ -1,0 +1,44 @@
+{
+  "dataRoles": [],
+  "objects": {
+    "apiSettings": {
+      "displayName": "API Settings",
+      "properties": {
+        "apiKey": {
+          "displayName": "Anthropic API Key",
+          "description": "Direct Claude key — leave blank when using a local proxy endpoint.",
+          "type": { "text": true }
+        },
+        "apiEndpoint": {
+          "displayName": "API Endpoint",
+          "description": "Override endpoint, e.g. http://localhost:5000/v1/messages. Leave blank to call Anthropic directly.",
+          "type": { "text": true }
+        },
+        "model": {
+          "displayName": "Model",
+          "type": { "text": true }
+        },
+        "systemPrompt": {
+          "displayName": "System Prompt",
+          "type": { "text": true }
+        }
+      }
+    },
+    "chatState": {
+      "properties": {
+        "serialized": {
+          "type": { "text": true }
+        }
+      }
+    }
+  },
+  "privileges": [
+    {
+      "name": "WebAccess",
+      "essential": true,
+      "parameters": ["https://api.anthropic.com", "http://localhost:5000"]
+    }
+  ],
+  "supportsLandingPage": true,
+  "supportsEmptyDataView": true
+}
